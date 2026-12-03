@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Loc.-de-DP-A/',
+  base: '/Loc.-de-DP-C/',
   plugins: [react()],
 })
