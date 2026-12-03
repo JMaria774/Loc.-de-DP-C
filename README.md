@@ -10,9 +10,8 @@ Este projeto apresenta um simulador baseado no Modelo de Dois Raios com Reflexã
 
 O programa pode ser utilizado diretamente pelo navegador, sem necessidade de instalação.
 
-[**Abrir Simulador**](https://joelanemaria.github.io/Localizacao-de-Descargas-Parciais-IC/)
+[**Abrir Simulador**]()
 
-Teste: https://jmaria774.github.io/Teste---Loc.-DP/ 
 ## Tecnologias utilizadas
 
 - React
